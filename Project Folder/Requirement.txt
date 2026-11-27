@@ -1,0 +1,8 @@
+Minimal requirements covering all the libraries used across data loading, preprocessing, modeling, and visualization in the project:
+
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+kagglehub
